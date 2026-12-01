@@ -4,7 +4,7 @@ The next generation of traffic capture software.
 
 ## Installation
 
-### Compile and install it yourself (Linux)
+### Install from `cargo` (Linux)
 
 #### Libpcap
 
@@ -20,7 +20,7 @@ sudo apt install libpcap-dev libclang-dev
 cargo install xxpdump --features "libpcap"
 ```
 
-### Compile and install it yourself (Windows)
+### Install from `cargo` (Windows)
 
 On Windows, there is only `npcap` as the underlying library option (regardless of whether the underlying library is `libpcap` or `libpnet`).
 
