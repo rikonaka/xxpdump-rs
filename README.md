@@ -17,7 +17,7 @@ sudo apt install libpcap-dev libclang-dev
 ```
 
 ```bash
-cargo install xxpdump --features "libpcap"
+cargo install xxpdump
 ```
 
 ### Install from `cargo` (Windows)
@@ -35,7 +35,7 @@ $env:LIB="D:\test"
 Then install it through command.
 
 ```bash
-cargo install xxpdump --features "libpnet"
+cargo install xxpdump --no-default-features --features "libpnet"
 ```
 
 ## Platform
